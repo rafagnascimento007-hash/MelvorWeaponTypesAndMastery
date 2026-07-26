@@ -51,7 +51,7 @@ export function addWeaponType(settings, namespaces) {
 
     Object.defineProperty(EquipmentItem.prototype, '_weaponXPSpeedMod', {
         get() {
-            return 3  // Note, changed to look prettier. The math is the same as before... whatever the math was before.
+            return 3.4  // Note, changed to look prettier. The math is the same as before... whatever the math was before.
         }
     });
     Object.defineProperty(EquipmentItem.prototype, 'weaponXPperSwing', { // These are UI values
