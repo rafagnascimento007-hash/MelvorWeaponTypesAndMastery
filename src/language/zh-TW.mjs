@@ -195,7 +195,7 @@ export const language = {
 </div>
 `,
     'MODIFIER_TOOLTIP_AXES4': '大出血\n在 20 秒內持續造成最高相當於所造傷害 500% 的傷害',
-    'MODIFIER_TOOLTIP_HEAVY2': '致命射擊 (15%)\n造成相當於敵人傷害減免 (DR) 100% 至 200% 的傷害。命中時，施加 1 層釘刺狀態。\n釘刺\n每層增加 +1% 攻擊間隔與 +1% 所受傷害，最高疊加 10 層。持續至戰鬥結束。',
+    'MODIFIER_TOOLTIP_HEAVY2': '<div class="text-center"><span class="text-warning font-weight-bold">致命一擊（25%）</span><br>造成相當於你普通傷害150%至300% + 敵人DR的傷害。命中時，施加1層「釘住」效果。<br><div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">釘住</span><br>每層攻擊間隔+5%，受到傷害+5%，最多10層。持續至戰鬥結束。</div>',
     'MODIFIER_TOOLTIP_HEAVY4': '脆弱\n每層增加 +1% 所受傷害，最高疊加 25 層，同時固定降低 10% 抗性',
     'MODIFIER_TOOLTIP_HEAVY5': '獵人姿態\n有 20% 機率無視抗性，獲得 10% 暴擊率與 50% 暴擊傷害倍率\n每次受到傷害時效果都會減弱',
 
@@ -362,16 +362,16 @@ export const language = {
 
 
 
-    'MODIFIER_TOOLTIP_GREAT3': '毀滅斬擊 (15%)\n揮舞利刃對敵人進行大範圍的弧形斬擊，發動 2 次攻擊，每次最高造成相當於正常傷害 75% 的傷害。\n命中時，有 5% 機率施加動搖狀態，持續 5 回合。\n動搖\n全局閃避率與抗性降低 5%',
-    'MODIFIER_TOOLTIP_BLUNTS3': '震盪重擊 (30%)\n猛烈砸向敵人的護甲，造成最高達 100 + (敵人傷害減免 DR)% 的正常傷害。可被閃避。\n施加恍惚狀態，持續 2 回合，且命中時有 20% 機率施加破甲狀態。',
-    'MODIFIER_TOOLTIP_CURVED3': '騎乘打擊 (15%)\n發動一次普通攻擊，命中時指揮你的同伴各自發起一次絕對命中的攻擊',
-    'MODIFIER_TOOLTIP_CROSS3': '精準瞄準 (15%)\n你找到了穩固的支撐點來架起弩弓，使最高傷害的 15% 附加至最低傷害中，持續 3 回合。\n若此增益已處於激活狀態，則改為發動一次普通攻擊。',
-    'MODIFIER_TOOLTIP_HTH3': '蓄力掌擊 (10%)\n凝聚你的內在力量並發動一次可被閃避的普通攻擊。命中時造成 100% 的正常傷害，並使敵人陷入眩暈狀態，持續 1 回合。',
-    'MENU_TOOLTIPS_ARTEFACTS3': '潘朵拉的火花 (15%)\n為自身和敵人施加一個三倍增強的隨機效果\n三倍增強\n所有效果傷害與屬性修正值均放大至 3 倍',
-    'MODIFIER_TOOLTIP_THRUSTING3': '熟練突刺 (15%)\n發起一次絕對命中且無視敵人抗性的突刺。造成 50% 的正常傷害',
-    'MODIFIER_TOOLTIP_DAGGER3': '盲區奇襲 (15%)\n利用敵人的視覺盲點。\n發動 1 + (隱匿值/50) 次打擊，每次造成 75% 的正常傷害。\n此打擊獲得 +30% 暴擊傷害倍率。',
-    'MODIFIER_TOOLTIP_HTH5': '疾風掌浪 (10%)\n以內在能量爆發出一連串密集的打擊。發動 2 次打擊，若處於無負重狀態則增加至 5 次。\n每次造成 50% 的正常傷害，且命中時有 10% 機率使敵人陷入眩暈狀態，持續 2 回合。',
-    'MODIFIER_TOOLTIP_LIGHT3': '箭雨風暴 (25%)\n向敵人周圍傾瀉 10 支箭矢，命中時每支箭矢造成 15% 的正常傷害。',
+    'MODIFIER_TOOLTIP_GREAT3': '<div class="text-center"><span class="text-warning font-weight-bold">毀滅斬（25%）</span><br>以寬闊的弧形斬擊敵人，攻擊2次，每次造成最多相當於普通傷害75%的傷害。<br> 命中時，有5%的機率使敵人陷入「動搖」狀態，持續5回合。<div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">動搖</span><br>全域閃避與抗性-5%</div>',
+    'MODIFIER_TOOLTIP_BLUNTS3': '<div class="text-center"><span class="text-warning font-weight-bold">腦震盪重擊（15%）</span><br>猛擊敵人的護甲，造成相當於100 + （敵人DR）%的普通傷害。可閃避。<br> 施加「遲鈍」效果，持續2回合，命中時有20%的機率施加「破損」效果。</div>',
+    'MODIFIER_TOOLTIP_CURVED3': '<div class="text-center"><span class="text-warning font-weight-bold">騎乘打擊（15%）</span><br>進行普通攻擊，命中時命令你的同伴各自發動一次無法閃避的攻擊</div>',
+    'MODIFIER_TOOLTIP_CROSS3': '<div class="text-center"><span class="text-warning font-weight-bold">瞄準（15%）</span><br>你找到穩固的支撐點來架穩弩弓，在3回合內獲得最大命中的+15%並加算到最小命中上。<br> 若該增益效果已處於啟用狀態，則改為進行普通攻擊。</div>',
+    'MODIFIER_TOOLTIP_HTH3': '<div class="text-center"><span class="text-warning font-weight-bold">運氣掌擊（15%）</span><br>凝聚你的內在力量，進行一次可閃避的普通攻擊。造成相當於普通傷害100%的傷害，命中時使敵人陷入眩暈狀態，持續1回合。</div>',
+    'MENU_TOOLTIPS_ARTEFACTS3': '<div class="text-center"><span class="text-warning font-weight-bold">潘朵拉之火花（15%）</span><br><span>對你自己和敵人施加一個三重充能的隨機效果</span><div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">三重充能</span><br><span>所有效果傷害和修正值均被放大3倍</span></div>',
+    'MODIFIER_TOOLTIP_THRUSTING3': '<div class="text-center"><span class="text-warning font-weight-bold">熟練突刺（15%）</span><br>進行一次無視敵人抗性、無法閃避的突刺，造成相當於150%普通傷害的傷害</div>',
+    'MODIFIER_TOOLTIP_DAGGER3': '<div class="text-center"><span class="text-warning font-weight-bold">趁虛而入（15%）</span><br>利用敵人的死角。<br>發動1 + （潛行/50）次攻擊，每次造成相當於普通傷害75%的傷害。<br> 攻擊獲得+30%爆擊倍率。</div>',
+    'MODIFIER_TOOLTIP_HTH5': '<div class="text-center"><span class="text-warning font-weight-bold">流水掌波（15%）</span><br>以內在能量釋放連續攻擊。攻擊2次，若處於輕裝狀態則攻擊5次。<br> 造成相當於普通傷害50%的傷害，命中時有10%的機率使敵人陷入眩暈狀態，持續2回合。</div>',
+    'MODIFIER_TOOLTIP_LIGHT3': '<div class="text-center"><span class="text-warning font-weight-bold">箭雨（25%）</span><br>釋放10支瞄準敵人周圍的箭矢，每支命中時造成相當於普通傷害15%的傷害。</div>',
 
 
     'SPECIAL_ATTACK_DESC_ DeathApproaches': "直擊敵人的致命弱點，造成相當於其最大生命值 ${attackDamageMaxValue0}% 的傷害。",
@@ -380,16 +380,17 @@ export const language = {
     'SPECIAL_ATTACK_DESC_ PandorasSpark': "為自身和敵人施加一個三倍增強的隨機效果",
     'SPECIAL_ATTACK_DESC_ MountedStrike': "發動一次普通攻擊，命中時指揮你的同伴各自發起一次絕對命中的攻擊。",
     'SPECIAL_ATTACK_DESC_ ConcussiveSmash': "猛烈砸向敵人的護甲，造成最高達 (100 + 敵人 DR)% 的正常傷害。\n命中時施加恍惚狀態，持續 2 回合，且有 ${onHitEffect1chance}% 機率施加破甲狀態。可被閃避。",
-    'SPECIAL_ATTACK_DESC_ DevastatingSlice': "揮舞利刃對敵人進行大範圍的弧形斬擊，發動 ${hitCount} 次攻擊，每次最高造成相當於正常傷害 ${attackDamageMaxValue0}% 的傷害。\n命中時，有 ${onHitEffect0chance}% 機率施加動搖狀態（使敵人的全局閃避率 -${onHitEffect0modValue}% 且總抗性 -${onHitEffect0modValue1}%，持續 ${onHitEffect0turns} 回合）。",
+    'SPECIAL_ATTACK_DESC_ DevastatingSlice': "揮舞利刃對敵人進行大範圍的弧形斬擊，發動 ${hitCount} 次攻擊，每次最高造成相當於正常傷害 ${attackDamageMaxValue0}% 的傷害。\n命中時，有 ${onHitEffect0chance}% 機率施加動搖狀態（使敵人的全局閃避率 -${onHitEffect0modValue0}% 且總抗性 -${onHitEffect0modValue1}%，持續 ${onHitEffect0turns} 回合）。",
     'SPECIAL_ATTACK_DESC_ ChannelledPalmStrike': "凝聚你的內在力量並發動一次可被閃避的普通攻擊。造成 ${attackDamageMaxValue0}% 的正常傷害，且命中時有 ${onHitEffect0chance}% 機率使敵人陷入眩暈狀態，持續 ${onHitEffect0turns} 回合。",
     'SPECIAL_ATTACK_DESC_ TakeAim': "你找到了穩固的支撐點來架起弩弓，使最高傷害的 +${preHitEffect0modValue0}% 附加至最低傷害中，持續 ${preHitEffect0turns} 回合。\n若此增益已處於激活狀態，則改為發動一次普通攻擊。",
-    'SPECIAL_ATTACK_DESC_ BigSmash': "重擊敵人，造成 ${attackDamageMaxValue0}% 的正常傷害。若成功命中，你將獲得蠻荒怪力效果，為你提供可疊加的 ${onHitEffect0modValue} 固定近戰最高傷害，持續至戰鬥結束。",
+    'SPECIAL_ATTACK_DESC_ BigSmash': "重擊敵人，造成 ${attackDamageMaxValue0}% 的正常傷害。若成功命中，你將獲得蠻荒怪力效果，為你提供可疊加的 ${onHitEffect0modValue0} 固定近戰最高傷害，持續至戰鬥結束。",
     'SPECIAL_ATTACK_DESC_ Eradication': "你徹底剝奪敵人的生命力，造成相當於其當前生命值 ${attackDamageMaxValue0}%-${attackDamageMaxValue1}% 的傷害，並為自身恢復相當於所造傷害 ${lifesteal}% 的生命值。\n此技能消耗祈禱點數。",
-    'SPECIAL_ATTACK_DESC_ RelentlessFury': "發動 ${hitCount} 次攻擊，每次造成相當於你最高傷害的一小部分：第 1 下—${attackDamageMaxValue0}%；第 2 下—${attackDamageMaxValue1}%；第 3 下—${attackDamageMaxValue2}%；第 4 下—${attackDamageMaxValue3}%；第 5 下—${attackDamageMaxValue4}%。每次命中均有 ${onHitEffect0chance}% 機率使你的傷害減免降低 ${onHitEffect0modValue}%（持續至戰鬥結束），並使敵人陷入 1 回合的眩暈狀態。",
+    'SPECIAL_ATTACK_DESC_ RelentlessFury': "發動 ${hitCount} 次攻擊，每次造成相當於你最高傷害的一小部分：第 1 下—${attackDamageMaxValue0}%；第 2 下—${attackDamageMaxValue1}%；第 3 下—${attackDamageMaxValue2}%；第 4 下—${attackDamageMaxValue3}%；第 5 下—${attackDamageMaxValue4}%。每次命中均有 ${onHitEffect0chance}% 機率使你的傷害減免降低 ${onHitEffect0modValue0}%（持續至戰鬥結束），並使敵人陷入 1 回合的眩暈狀態。",
     'SPECIAL_ATTACK_DESC_ BarrageOfFlamingDeath': "你的雙拳化作永恆之火拉格納的化身。發動 ${hitCount} 次攻擊，每次造成相當於你最高傷害的一小部分：第 1 下—${attackDamageMaxValue0}%；第 2 下—${attackDamageMaxValue1}%；第 3 下—${attackDamageMaxValue2}%；第 4 下—${attackDamageMaxValue3}%。每次命中均有 ${onHitEffect0chance}% 機率（若敵人正處於點燃狀態則機率翻倍）施加枯萎死火效果——這是一種強力的灼燒，會在 ${onHitEffect0duration} 秒內持續造成相當於敵人當前生命值 ${onHitEffect0DamageMaxValue0}% 的傷害。",
     'SPECIAL_ATTACK_DESC_ SpikedCarapace': "你的護手瞬間生長，在身體周圍形成一個帶刺的護殼，持續 ${preHitEffect0turns} 回合。在此護殼的保護下，你獲得 +${preHitEffect0modValue0}% 傷害反射、+${preHitEffect0modValue1}% 減速效果免疫機率，以及 +${preHitEffect0modValue2} 固定傷害減免。\n若此增益已處於激活狀態，則改為發動一次普通攻擊。",
-    'SPECIAL_ATTACK_DESC_ Stonewall': "將雙拳砸入岩土之中，你凝聚出一道石牆護盾，在 ${preHitEffect0turns} 回合內為你提供 +${preHitEffect0modValue0}% 固定傷害減免。\n隨後將巨石擲向敵人，造成相當於你防禦等級 ${attackDamageMaxValue0}%-${attackDamageMaxValue1}% 的傷害。絕對命中。",
-    'SPECIAL_ATTACK_DESC_ LichsMadness': "讓自身被幽冥之火吞噬，同時四肢化為漆黑的冰晶碎片，為自身施加點燃與霜凍灼燒狀態，隨後發動 ${hitCount} 次打擊。\n第 1 次攻擊造成 ${attackDamageMaxValue0}% 的正常傷害（若敵人正處於點燃狀態則傷害翻倍）。\n第 2 和第 3 次攻擊造成相當於 ${attackDamageMaxValue1} + 魔法等級 ${attackDamageMaxValue2}% 的傷害。\n每次命中均有 ${onHitEffect0chance}% 機率施加點燃狀態（在 ${onHitEffect0duration} 秒內持續造成相當於敵人當前生命值 ${onHitEffect0DamageMaxValue0}% 的傷害）以及持續 ${onHitEffect2turns} 回合的霜凍灼燒狀態。",
+    'SPECIAL_ATTACK_DESC_ Stonewall': "將拳頭砸入岩石大地，召喚出石盾，使你在${preHitEffect0turns}回合內獲得+${preHitEffect0modValue0}%的固定傷害減免。<br> 隨後將石塊投向敵人，造成相當於你防禦等級${attackDamageMinValue0}%-${attackDamageMaxValue0}%的傷害。無法閃避。",
+    'SPECIAL_ATTACK_DESC_ LichsMadness': "讓自身被幽冥之火吞噬，同時四肢化為漆黑的冰晶碎片，為自身施加點燃與霜凍灼燒狀態，隨後發動 ${hitCount} 次打擊。\n第 1 次攻擊造成 ${attackDamageMaxValue0}% 的正常傷害（若敵人正處於點燃狀態則傷害翻倍）。\n第 2 和第 3 次攻擊造成相當於 ${attackDamageMaxValue1} + 魔法等級 ${attackDamageMaxValue2}% 的傷害。\n每次命中均有 ${onHitEffect0chance}% 機率施加點燃狀態（在 ${onHitEffect0duration} 秒內持續造成相當於敵人當前生命值 ${onHitEffect0DamageMaxValue0}% 的傷害）以及持續 ${onHitEffect1turns} 回合的霜凍灼燒狀態。",
+    'SPECIAL_ATTACK_DESC_ FistOfTheWinterWinds': "駕馭寒冬之風，造成相當於普通傷害${attackDamageMaxValue0}% + 魔法等級${attackDamageMaxValue1}%的傷害。命中時，有${onHitEffect0chance}%的機率造成凍結效果，持續${onHitEffect0turns}回合。",
     'SPECIAL_ATTACK_DESC_ ToxicNeedleFlurry': "從指節間連續快速射出 ${hitCount} 根微型毒針，每根最高造成相當於你正常傷害 ${attackDamageMaxValue0}% 的傷害（可被閃避）。\n命中時有 ${onHitEffect0chance}% 機率施加劇毒狀態，在 ${onHitEffect0duration} 秒內持續造成相當於敵人最大生命值 ${onHitEffect0DamageMaxValue0}% 的傷害。",
     'SPECIAL_ATTACK_DESC_ CycloneFist': "讓疾風環繞自身，持續 ${duration} 秒，期間發動 ${hitCount} 次打擊，每次造成 ${attackDamageMaxValue0}% 的正常傷害。在攻擊結束前提供 +${preHitEffect0modValue0}% 全局閃避率與 +${preHitEffect0modValue1} 固定傷害反射。可被閃避。",
     'SPECIAL_ATTACK_DESC_ Shatterstrikes': "引導水晶能量，對目標發起兩次迅捷的打擊，每次造成相當於你最高傷害 ${attackDamageMaxValue0}% 的傷害（若敵人正處於結晶狀態則傷害翻倍）。\n命中時，有 ${onHitEffect0chance}% 機率施加結晶狀態（目標被眩暈且承受傷害 +50%），持續 ${onHitEffect0turns} 回合；且有 ${onHitEffect1chance}% 機率施加水晶制裁狀態（目標的下一次攻擊無法造成傷害）。",
@@ -398,7 +399,7 @@ export const language = {
     'SPECIAL_ATTACK_DESC_ Blindside': "利用敵人的視覺盲點，發動 ${hitCount} ( 1 + (隱匿值/50) ) 次打擊。\n打擊造成 ${attackDamageMaxValue0}% 的正常傷害，且獲得 +${preHitEffect0modValue0}% 暴擊傷害倍率。",
     'SPECIAL_ATTACK_DESC_ EchoingPalmStrike': "以內在能量爆發出一連串密集的打擊。發動 ${hitCount} 次打擊（若處於無負重狀態則次數更多）。\n每次造成 ${attackDamageMaxValue0}% 的正常傷害，且依據命中情況有 ${onHitEffect0chance}% 機率使敵人陷入眩暈狀態，持續 ${onHitEffect0turns} 回合。",
     'SPECIAL_ATTACK_DESC_ MultiShot': "向敵人周圍傾瀉由 ${hitCount} 支箭矢組成的箭雨，命中時每支箭矢造成 ${attackDamageMaxValue0}% 的正常傷害。",
-    'SPECIAL_ATTACK_DESC_ PowerShot': "你極其精準地射出一支致命的孤箭，造成相當於敵人 DR ${attackDamageMinValue0}% 至 ${attackDamageMaxValue0}% 的傷害。\n若你的命中率等級高於 ${minAccuracy}，則此攻擊絕對不會命中失敗。\n命中時，施加 1 層釘刺狀態（每層增加 +${onHitEffect0modValue0}% 攻擊間隔與 +${onHitEffect0modValue1}% 所受傷害，最高 10 層）。持續至戰鬥結束。",
+    'SPECIAL_ATTACK_DESC_ PowerShot': "你以絕對的把握射出一支致命之箭，造成相當於普通命中傷害${attackDamageMinValue0}%-${attackDamageMaxValue0}% +（目標DR%）的傷害（例如：敵人DR為25%，則造成175%-325%的普通命中傷害）。如果你的命中評分高於50,000，則此攻擊必定命中。命中時，施加1層「釘住」效果（+${onHitEffect0modValue0}%攻擊間隔，以及+${onHitEffect0modValue1}%受到傷害，最多疊加10層）。持續至戰鬥結束。",
 
     'MENU_SETTINGS_TOOLTIP': '設定此命名空間底下的武器是否應劃分類別，或者是否能獲取和貢獻經驗值',
 

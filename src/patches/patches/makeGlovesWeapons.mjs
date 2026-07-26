@@ -49,7 +49,7 @@ const gloves = [
 
     },
     {
-        item: "melvorF:Elementalist_Gloves", attackType: "magic", wepStats:
+        item: "melvorF:Elementalist_Gloves", attackType: "melee", wepStats:
             [{ key: 'attackSpeed', value: 2200 }, { key: 'magicDamageBonus', value: 20 }, { key: 'magicAttackBonus', value: 20 }, { key: 'magicDefenceBonus', value: 20 }, { key: 'resistance', value: 4 },], combatEffects: [
                 {
                     "appliesWhen": "HitByAttack",
@@ -141,7 +141,7 @@ const gloves = [
             [{ key: 'attackSpeed', value: 2200 }, { key: 'meleeStrengthBonus', value: 106 }, { key: 'stabAttackBonus', value: 106 }, { key: 'slashAttackBonus', value: 106 }, { key: 'blockAttackBonus', value: 106 }, { key: 'meleeDefenceBonus', value: 110 }, { key: 'rangedDefenceBonus', value: 120 }, { key: 'magicDefenceBonus', value: 55 }, { key: 'resistance', value: 11 },], specialAttacks: ["WTM:RelentlessFury"]
     },
     {
-        item: "melvorAoD:Eradicating_Gloves", attackType: "magic", wepStats:
+        item: "melvorAoD:Eradicating_Gloves", attackType: "melee", wepStats:
             [{ key: 'attackSpeed', value: 2200 }, { key: 'meleeStrengthBonus', value: 101 }, { key: 'stabAttackBonus', value: 101 }, { key: 'slashAttackBonus', value: 101 }, { key: 'blockAttackBonus', value: 101 }, { key: 'meleeDefenceBonus', value: 121 }, { key: 'rangedDefenceBonus', value: 132 }, { key: 'magicDefenceBonus', value: 72 }, { key: 'resistance', value: 12 },], specialAttacks: ["WTM:Eradication"]
     },
     {

@@ -201,7 +201,7 @@ export const language = {
 </div>
 `,
     'MODIFIER_TOOLTIP_AXES4': '<div class="text-center"><span class="text-success font-weight-bold">Hemorrhage</span><br>20秒間かけて、与えたダメージの最大 500% 分のダメージを与える</div>',
-    'MODIFIER_TOOLTIP_HEAVY2': '<div class="text-center"><span class="text-warning font-weight-bold">Killshot (15%)</span><br>敵のダメージ軽減（DR）の 100% から 200% に等しいダメージを与える。命中時、Pinnedを1スタック付与する。<br><div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">Pinned</span><br>1スタックにつき攻撃間隔 +1% および 被ダメージ +1%（最大10スタック）。戦闘終了まで持続。</div>',
+    'MODIFIER_TOOLTIP_HEAVY2': '<div class="text-center"><span class="text-warning font-weight-bold">キルショット（25%）</span><br>通常ダメージの150%～300% + 敵のDRに相当するダメージを与える。命中時、「拘束」を1スタック付与する。<br><div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">拘束</span><br>スタックごとに攻撃間隔+5%、被ダメージ+5%（最大10スタック）。戦闘終了まで持続する。</div>',
     'MODIFIER_TOOLTIP_HEAVY4': '<div class="text-center"><span class="text-success font-weight-bold">Vulnerability</span><br>1スタックにつき被ダメージ +1%（最大25スタック）、固定耐性 -10%</div>',
     'MODIFIER_TOOLTIP_HEAVY5': '<div class="text-center"><span class="text-success font-weight-bold">Hunter Stance</span><br>25% の確率で耐性を無視、クリティカル率 10%、およびクリティカル倍率 50%<br> 被弾するたびに効果が弱まる</div>',
 
@@ -374,16 +374,16 @@ export const language = {
 
 
 
-    'MODIFIER_TOOLTIP_GREAT3': '<div class="text-center"><span class="text-warning font-weight-bold">Devastating Slice (15%)</span><br>大きく弧を描くような斬撃を放ち、1撃あたり通常ダメージの最大 75% 分のダメージを2回与える。<br> 命中時、5% の確率で5ターンの間「動揺（Shaken）」を付与する。<div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">Shaken</span><br>全体の回避率および耐性 -5%</div>',
-    'MODIFIER_TOOLTIP_BLUNTS3': '<div class="text-center"><span class="text-warning font-weight-bold">Concussive Smash (30%)</span><br>敵の防具を激しく叩きつけ、最大で「100 + 敵のDR」% 分の通常ダメージを与える（回避可能）。<br> 2ターンの間「目眩（Daze）」を付与し、命中時に 20% の確率で「破壊（Broken）」を付与する。</div>',
-    'MODIFIER_TOOLTIP_CURVED3': '<div class="text-center"><span class="text-warning font-weight-bold">Mounted Strike (15%)</span><br>通常攻撃を行い、命中時に仲間（使い魔）全員にそれぞれ必中攻撃を行わせる</div>',
-    'MODIFIER_TOOLTIP_CROSS3': '<div class="text-center"><span class="text-warning font-weight-bold">Take Aim (15%)</span><br>クロスボウをしっかりと支える台座を確保し、3ターンの間、最小ヒットに最大ヒットの +15% 分を加算する。<br> すでにこのバフが有効な場合は、代わりに通常攻撃を行う。</div>',
-    'MODIFIER_TOOLTIP_HTH3': '<div class="text-center"><span class="text-warning font-weight-bold">Channeled Palm Strike (10%)</span><br>内に秘めた力を集中させ、回避可能な通常攻撃を放つ。通常ダメージの 100% を与え、命中時に敵を1ターンの間スタン状態にする。</div>',
-    'MENU_TOOLTIPS_ARTEFACTS3': '<div class="text-center"><span class="text-warning font-weight-bold">Pandora\'s Spark (15%)</span><br><span>自身と敵にトリプルチャージされたランダムな効果を付与する</span><div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">Triple-charge</span><br><span>すべての効果ダメージとモディファイア値が 3倍 に増幅される</span></div>',
-    'MODIFIER_TOOLTIP_THRUSTING3': '<div class="text-center"><span class="text-warning font-weight-bold">Practiced Lunge (15%)</span><br>敵の耐性を無視する必中の突きを繰り出す。通常ダメージの 50% を与える</div>',
-    'MODIFIER_TOOLTIP_DAGGER3': '<div class="text-center"><span class="text-warning font-weight-bold">Blindside (15%)</span><br>敵の死角を突く。<br>「1 + (隠密/50)」回攻撃し、通常ダメージの 75% を与える。<br> 各攻撃のクリティカル倍率 +30%。</div>',
-    'MODIFIER_TOOLTIP_HTH5': '<div class="text-center"><span class="text-warning font-weight-bold">Flowing Palm Wave (10%)</span><br>内なるエネルギーと共に怒涛の連撃を繰り出す。2回攻撃（unburdened状態の場合は5回攻撃）。<br> 通常ダメージの 50% を与え、命中時に 10% の確率で敵を2ターンの間スタン状態にする。</div>',
-    'MODIFIER_TOOLTIP_LIGHT3': '<div class="text-center"><span class="text-warning font-weight-bold">Hail of Arrows (25%)</span><br>敵の周囲に向けて10本の矢を一斉に放ち、命中時にそれぞれ通常ダメージの 15% を与える。</div>',
+    'MODIFIER_TOOLTIP_GREAT3': '<div class="text-center"><span class="text-warning font-weight-bold">デバステイティング・スライス（25%）</span><br>大きく弧を描く一撃を敵に叩き込み、2回攻撃し、それぞれ通常ダメージの最大75%を与える。<br> 命中時、5%の確率で5ターンの間「動揺」を付与する。<div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">動揺</span><br>グローバル回避率とレジストが-5%</div>',
+    'MODIFIER_TOOLTIP_BLUNTS3': '<div class="text-center"><span class="text-warning font-weight-bold">脳震盪の一撃（15%）</span><br>敵の防具を叩き、100 + （敵のDR）%の通常ダメージを与える。回避可能。<br> 2ターンの間「めまい」を付与し、命中時20%の確率で「破損」を付与する。</div>',
+    'MODIFIER_TOOLTIP_CURVED3': '<div class="text-center"><span class="text-warning font-weight-bold">騎乗攻撃（15%）</span><br>通常攻撃を行う。命中時、仲間に指示を出し、それぞれ回避不可の攻撃を行わせる</div>',
+    'MODIFIER_TOOLTIP_CROSS3': '<div class="text-center"><span class="text-warning font-weight-bold">狙いを定める（15%）</span><br>クロスボウを支える確かな支点を見つけ、3ターンの間、最大ヒットの+15%を最小ヒットに加算する。<br> 効果がすでに発動している場合は、代わりに通常攻撃を行う。</div>',
+    'MODIFIER_TOOLTIP_HTH3': '<div class="text-center"><span class="text-warning font-weight-bold">練気の掌打（15%）</span><br>内なる力を練り上げ、回避可能な通常攻撃を行う。通常ダメージの100%を与え、命中時に敵を1ターンの間スタンさせる。</div>',
+    'MENU_TOOLTIPS_ARTEFACTS3': '<div class="text-center"><span class="text-warning font-weight-bold">パンドラの火花（15%）</span><br><span>自分自身と敵にランダムな効果を3重チャージで付与する</span><div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">3重チャージ</span><br><span>すべての効果ダメージと修正値が3倍に増幅される</span></div>',
+    'MODIFIER_TOOLTIP_THRUSTING3': '<div class="text-center"><span class="text-warning font-weight-bold">熟練の突き（15%）</span><br>敵のレジストを無視する回避不可の突きを繰り出す。通常ダメージの150%を与える</div>',
+    'MODIFIER_TOOLTIP_DAGGER3': '<div class="text-center"><span class="text-warning font-weight-bold">奇襲（15%）</span><br>敵の死角を突く。<br>1 + （隠密/50）回の攻撃を行い、それぞれ通常ダメージの75%を与える。<br> 攻撃はクリティカルヒット倍率+30%を得る。</div>',
+    'MODIFIER_TOOLTIP_HTH5': '<div class="text-center"><span class="text-warning font-weight-bold">流水の掌波（15%）</span><br>内なるエネルギーで怒涛の連撃を放つ。2回、身軽な状態なら5回攻撃する。<br> 通常ダメージの50%を与え、命中時10%の確率で敵を2ターンの間スタンさせる。</div>',
+    'MODIFIER_TOOLTIP_LIGHT3': '<div class="text-center"><span class="text-warning font-weight-bold">矢の雨（25%）</span><br>敵の周囲を狙った10本の矢の雨を放ち、それぞれ命中時に通常ダメージの15%を与える。</div>',
 
 
     'SPECIAL_ATTACK_DESC_ DeathApproaches': "敵の弱点を突き、対象の最大HPの ${attackDamageMaxValue0}% 分のダメージを与える。",
@@ -392,16 +392,17 @@ export const language = {
     'SPECIAL_ATTACK_DESC_ PandorasSpark': "自身と敵にトリプルチャージされたランダムな効果を付与する。",
     'SPECIAL_ATTACK_DESC_ MountedStrike': "通常攻撃を行い、命中時に仲間（使い魔）全員にそれぞれ必中攻撃を行わせる。",
     'SPECIAL_ATTACK_DESC_ ConcussiveSmash': "敵の防具を激しく叩きつけ、最大で (100 + 敵のDR)% 分の通常ダメージを与える。<br> 命中時、2ターンの間「目眩（Daze）」を付与し、${onHitEffect1chance}% の確率で「破壊（Broken）」を付与する（回避可能）。",
-    'SPECIAL_ATTACK_DESC_ DevastatingSlice': "大きく弧を描くような斬撃を放ち、1撃あたり通常ダメージの最大 ${attackDamageMaxValue0}% 分のダメージを ${hitCount} 回与える。<br> 命中時、${onHitEffect0chance}% の確率で敵に「動揺（Shaken）」を付与する（${onHitEffect0turns} ターンの間、全体の回避率 -${onHitEffect0modValue}% および 総耐性 -${onHitEffect0modValue1}%）。",
+    'SPECIAL_ATTACK_DESC_ DevastatingSlice': "大きく弧を描くような斬撃を放ち、1撃あたり通常ダメージの最大 ${attackDamageMaxValue0}% 分のダメージを ${hitCount} 回与える。<br> 命中時、${onHitEffect0chance}% の確率で敵に「動揺（Shaken）」を付与する（${onHitEffect0turns} ターンの間、全体の回避率 -${onHitEffect0modValue0}% および 総耐性 -${onHitEffect0modValue1}%）。",
     'SPECIAL_ATTACK_DESC_ ChannelledPalmStrike': "内に秘めた力を集中させ、回避可能な通常攻撃を放つ。通常ダメージの ${attackDamageMaxValue0}% を与え、命中時に ${onHitEffect0chance}% の確率で敵を ${onHitEffect0turns} タターンスタン状態にする。",
     'SPECIAL_ATTACK_DESC_ TakeAim': "クロスボウをしっかりと支える台座を確保し、${preHitEffect0turns} ターンの間、最小ヒットに最大ヒットの +${preHitEffect0modValue0}% 分を加算する。<br> すでにこのバフが有効な場合は、代わりに通常攻撃を行う。",
-    'SPECIAL_ATTACK_DESC_ BigSmash': "通常ダメージの ${attackDamageMaxValue0}% で敵を叩きつける。命中時、戦闘終了まで累積する固定近接最大ヒットを ${onHitEffect0modValue} 付与する「野蛮なる剛力（Barbaric Strength）」を獲得する。",
+    'SPECIAL_ATTACK_DESC_ BigSmash': "通常ダメージの ${attackDamageMaxValue0}% で敵を叩きつける。命中時、戦闘終了まで累積する固定近接最大ヒットを ${onHitEffect0modValue0} 付与する「野蛮なる剛力（Barbaric Strength）」を獲得する。",
     'SPECIAL_ATTACK_DESC_ Eradication': "敵の生命力を消し去り、対象の現在HPの ${attackDamageMaxValue0}%～${attackDamageMaxValue1}% に相当するダメージを与え、与えたダメージの ${lifesteal}% 分を回復する。<br> 祈祷ポイント（Prayer Points）を消費する。",
-    'SPECIAL_ATTACK_DESC_ RelentlessFury': "${hitCount} 回の攻撃を行い、それぞれ最大ヒットの低い割合のダメージを与える：1回目—${attackDamageMaxValue0}%、2回目—${attackDamageMaxValue1}%、3回目—${attackDamageMaxValue2}%、4回目—${attackDamageMaxValue3}%、5回目—${attackDamageMaxValue4}%。各ヒット時に ${onHitEffect0chance}% の確率で、戦闘終了まで自身のダメージ軽減（DR）を ${onHitEffect0modValue}% 減少させ、敵に1ターンのスタンを付与する。",
+    'SPECIAL_ATTACK_DESC_ RelentlessFury': "${hitCount} 回の攻撃を行い、それぞれ最大ヒットの低い割合のダメージを与える：1回目—${attackDamageMaxValue0}%、2回目—${attackDamageMaxValue1}%、3回目—${attackDamageMaxValue2}%、4回目—${attackDamageMaxValue3}%、5回目—${attackDamageMaxValue4}%。各ヒット時に ${onHitEffect0chance}% の確率で、戦闘終了まで自身のダメージ軽減（DR）を ${onHitEffect0modValue0}% 減少させ、敵に1ターンのスタンを付与する。",
     'SPECIAL_ATTACK_DESC_ BarrageOfFlamingDeath': "両拳に永遠の炎「ラグナロク」の相貌を宿す。${hitCount} 回の攻撃を行い、それぞれ最大ヒットの低い割合のダメージを与える：1回目—${attackDamageMaxValue0}%、2回目—${attackDamageMaxValue1}%、3回目—${attackDamageMaxValue2}%、4回目—${attackDamageMaxValue3}%。各ヒット時に ${onHitEffect0chance}% の確率（敵が炎上中の場合は確率2倍）で「デッドファイア（Deadfire）」を付与する。デッドファイアは強力な炎上効果であり、${onHitEffect0duration}秒かけて敵の現在体力の ${onHitEffect0DamageMaxValue0}% 分をダメージとして与える。",
     'SPECIAL_ATTACK_DESC_ SpikedCarapace': "手袋が瞬時に成長し、${preHitEffect0turns} ターンの間、自身の身体を包むトゲだらけの殻となる。この甲殻で保護されている間、反射ダメージ +${preHitEffect0modValue0}%、速度低下効果を無視する確率 +${preHitEffect0modValue1}%、および固定ダメージ軽減（DR）+${preHitEffect0modValue2}% を獲得する。<br> すでにこのバフが有効な場合は、代わりに通常攻撃を行う。",
-    'SPECIAL_ATTACK_DESC_ Stonewall': "岩だらけの大地に両拳を叩きつけて石の障壁を作り出し、${preHitEffect0turns} ターンの間、固定ダメージ軽減（DR）+${preHitEffect0modValue0}% を獲得する。<br> その後、その岩を敵に投げつけ、自身の防御レベルの ${attackDamageMaxValue0}%～${attackDamageMaxValue1}% に等しいダメージを与える（必中）。",
-    'SPECIAL_ATTACK_DESC_ LichsMadness': "四肢が漆黒の氷塊へと変わる中、自身を陰りの炎で包み込み、自身に炎上（Burn）と凍氷傷（Frostburn）を付与してから ${hitCount} 回攻撃する。<br> 1回目の攻撃では通常ダメージの ${attackDamageMaxValue0}%（敵が炎上中の場合は2倍）を与える。<br> 2回目と3回目の攻撃では、${attackDamageMaxValue1} + 魔法レベルの ${attackDamageMaxValue2}% に等しいダメージを与える。<br> 各ヒット時に ${onHitEffect0chance}% の確率で、${onHitEffect0duration}秒かけて敵の現在体力の ${onHitEffect0DamageMaxValue0}% 分をダメージとして与える炎上効果、および ${onHitEffect2turns} タターンの凍氷傷を付与する。",
+    'SPECIAL_ATTACK_DESC_ Stonewall': "拳を岩の大地に打ち込み、石の盾を呼び出して${preHitEffect0turns}ターンの間、固定ダメージ軽減+${preHitEffect0modValue0}%を得る。<br> その後、石を敵に投げつけ、防御レベルの${attackDamageMinValue0}%～${attackDamageMaxValue0}%に相当するダメージを与える。回避不可。",
+    'SPECIAL_ATTACK_DESC_ LichsMadness': "四肢が漆黒の氷塊へと変わる中、自身を陰りの炎で包み込み、自身に炎上（Burn）と凍氷傷（Frostburn）を付与してから ${hitCount} 回攻撃する。<br> 1回目の攻撃では通常ダメージの ${attackDamageMaxValue0}%（敵が炎上中の場合は2倍）を与える。<br> 2回目と3回目の攻撃では、${attackDamageMaxValue1} + 魔法レベルの ${attackDamageMaxValue2}% に等しいダメージを与える。<br> 各ヒット時に ${onHitEffect0chance}% の確率で、${onHitEffect0duration}秒かけて敵の現在体力の ${onHitEffect0DamageMaxValue0}% 分をダメージとして与える炎上効果、および ${onHitEffect1turns} タターンの凍氷傷を付与する。",
+    'SPECIAL_ATTACK_DESC_ FistOfTheWinterWinds': "冬の風を操り、通常ダメージの${attackDamageMaxValue0}% + 魔力レベルの${attackDamageMaxValue1}%のダメージを与える。命中時、${onHitEffect0chance}%の確率で${onHitEffect0turns}ターンの間「凍結」を付与する。",
     'SPECIAL_ATTACK_DESC_ ToxicNeedleFlurry': "ナックルから小針を怒涛の勢いで ${hitCount} 発発射し、それぞれ通常ダメージの最大 ${attackDamageMaxValue0}% 分を与える（回避可能）。<br> 命中時、${onHitEffect0chance}% の確率で、${onHitEffect0duration}秒かけて敵の最大体力の ${onHitEffect0DamageMaxValue0}% 分をダメージとして与える毒を付与する。",
     'SPECIAL_ATTACK_DESC_ CycloneFist': "${duration}秒間自身を風で包み込みながら、通常ダメージを ${hitCount} 回与える。攻撃が終了するまで、全体の回避率 +${preHitEffect0modValue0}% および 固定反射ダメージ +${preHitEffect0modValue1} を付与する（回避可能）。",
     'SPECIAL_ATTACK_DESC_ Shatterstrikes': "結晶の力を利用して標的に2回の素早い一撃を放ち、それぞれ最大ヒットの ${attackDamageMaxValue0}% 分（敵が結晶化状態の場合は2倍）のダメージを与える。<br> 命中時、${onHitEffect0chance}% の確率で結晶化（対象はスタンし、受けるダメージ +50%）を ${onHitEffect0turns} タターン付与し、${onHitEffect1chance}% の確率で結晶の制裁（対象の次の攻撃の与ダメージをゼロにする）を付与する。",
@@ -410,7 +411,7 @@ export const language = {
     'SPECIAL_ATTACK_DESC_ Blindside': "敵の死角を突き、${hitCount} ( 1 + (隠密/50) ) 回攻撃する。<br> 各撃は通常ダメージの ${attackDamageMaxValue0}% を与え、クリティカル倍率 +${preHitEffect0modValue0}% を持つ。",
     'SPECIAL_ATTACK_DESC_ EchoingPalmStrike': "内なるエネルギーと共に怒涛の連撃を繰り出す。${hitCount} 回攻撃（unburdened状態の場合はさらに増加）。<br> 通常ダメージの ${attackDamageMaxValue0}% を与え、命中時に ${onHitEffect0chance}% の確率で敵を ${onHitEffect0turns} タターンスタン状態にする。",
     'SPECIAL_ATTACK_DESC_ MultiShot': "敵の周囲に向けて ${hitCount} 本の矢を一斉に放ち、命中時にそれぞれ通常ダメージの ${attackDamageMaxValue0}% を与える。",
-    'SPECIAL_ATTACK_DESC_ PowerShot': "絶対的な確信を持って致命的な矢を1本放ち、敵のDRの ${attackDamageMinValue0}% から ${attackDamageMaxValue0}% に等しいダメージを与える。<br> 自身の命中率が ${minAccuracy} より高い場合、この攻撃は必中となる。<br> 命中時、釘付け（Pinned：1スタックにつき攻撃間隔 +${onHitEffect0modValue0}% および 被ダメージ +${onHitEffect0modValue1}%、最大10スタック）を1スタック付与する。戦闘終了まで持続。",
+    'SPECIAL_ATTACK_DESC_ PowerShot': "絶対的な確信を持って必殺の矢を一本放ち、${attackDamageMinValue0}%~${attackDamageMaxValue0}% + (対象のDR%)の通常ヒットダメージを与える（例:敵のDRが25%の場合、通常ヒットダメージは175%~325%になる）。命中率が50,000を超えている場合、この攻撃は絶対に外れない。命中時、「拘束」を1スタック付与する（+${onHitEffect0modValue0}%の攻撃間隔、および+${onHitEffect0modValue1}%の被ダメージ増加、最大10スタック）。戦闘終了まで持続する。",
 
     'MENU_SETTINGS_TOOLTIP': 'このネームスペースの武器に系統を設定するか、およびXPを獲得・貢献させるかどうかを切り替えます',
 

@@ -25,15 +25,15 @@
       },
       {
         "id": "PowerShot",
-        "defaultChance": 15,
+        "defaultChance": 25,
         "damage": [
           {
             "damageType": "Custom",
-            "character": "Attacker",
-            "maxRoll": "MaxHitDR",
-            "maxPercent": 200,
+            "character": "Target",
             "minRoll": "MaxHitDR",
-            "minPercent": 100,
+            "minPercent": 150,
+            "maxRoll": "MaxHitDR",
+            "maxPercent": 300,
             "roll": true
           }
         ],
@@ -44,18 +44,18 @@
           }
         ],
         "cantMiss": true,
-        "minAccuracy": 70000,
+        "minAccuracy": 60000,
         "attackCount": 1,
-        "attackInterval": 1500,
+        "attackInterval": 1000,
         "lifesteal": 0,
         "name": "Killshot",
-        "description": "You loose a single fatal arrow with absolute certainty, dealing damage equal to ${attackDamageMinValue0}% - ${attackDamageMaxValue0}% of their DR. If your Accuracy Rating is higher than ${minAccuracy} then this attack can't miss. On a hit, inflict 1 stack of Pinned (+${onHitEffect0modValue0}% Attack Interval and +${onHitEffect0modValue1}%, max 10 stacks) Damage Taken. Lasts until the End of the Fight.",
+        "description": "You loose a single fatal arrow with absolute certainty, dealing ${attackDamageMinValue0}%-${attackDamageMaxValue0}% + (Target DR%) Normal Hit damage (Eg. Enemy has 25% DR = 175%-325% normal hit damage). If your Accuracy Rating is higher than 50,000 then this attack can't miss. On a hit, inflict 1 stack of Pinned (+${onHitEffect0modValue0}% Attack Interval and +${onHitEffect0modValue1}%, max 10 stacks) Damage Taken. Lasts until the End of the Fight.",
         "descriptionGenerator": "Attack for <damage>, <hitEffect> on hit. If Accuracy Rating higher than <minAccuracy>, <canMiss>.",
         "usesRunesPerProc": false
       },
       {
         "id": "ChannelledPalmStrike",
-        "defaultChance": 10,
+        "defaultChance": 15,
         "damage": [
           {
             "damageType": "Normal",
@@ -85,7 +85,7 @@
       },
       {
         "id": "EchoingPalmStrike",
-        "defaultChance": 10,
+        "defaultChance": 15,
         "damage": [
           {
             "damageType": "Normal",
@@ -136,7 +136,7 @@
       },
       {
         "id": "BigSmash",
-        "defaultChance": 20,
+        "defaultChance": 15,
         "damage": [
           {
             "damageType": "Normal",
@@ -154,20 +154,19 @@
         "attackInterval": 100,
         "lifesteal": 0,
         "name": "Big Smash",
-        "description": "Smash the enemy for ${attackDamageMaxValue0}% of your normal damage. If you hit, you gain Barbaric Strength, giving you ${onHitEffect0modValue} stacking Flat Melee Max Hit until the End of the Fight.",
+        "description": "Smash the enemy for ${attackDamageMaxValue0}% of your normal damage. If you hit, you gain Barbaric Strength, giving you ${onHitEffect0modValue0} stacking Flat Melee Max Hit until the End of the Fight.",
         "descriptionGenerator": "You make an attack that deals <damage>. On hit, <hitEffect>.",
         "usesRunesPerProc": false
       },
-     
       {
         "id": "RelentlessFury",
-        "defaultChance": 100,
+        "defaultChance": 15,
         "damage": [
           {
             "damageType": "Custom",
             "character": "Attacker",
             "maxRoll": "MaxHit",
-            "maxPercent": 2,
+            "maxPercent": 6,
             "roll": false,
             "attackCount": 0
           },
@@ -175,7 +174,7 @@
             "damageType": "Custom",
             "character": "Attacker",
             "maxRoll": "MaxHit",
-            "maxPercent": 4,
+            "maxPercent": 12,
             "roll": false,
             "attackCount": 1
           },
@@ -183,7 +182,7 @@
             "damageType": "Custom",
             "character": "Attacker",
             "maxRoll": "MaxHit",
-            "maxPercent": 8,
+            "maxPercent": 24,
             "roll": false,
             "attackCount": 2
           },
@@ -191,7 +190,7 @@
             "damageType": "Custom",
             "character": "Attacker",
             "maxRoll": "MaxHit",
-            "maxPercent": 16,
+            "maxPercent": 48,
             "roll": false,
             "attackCount": 3
           },
@@ -199,7 +198,7 @@
             "damageType": "Custom",
             "character": "Attacker",
             "maxRoll": "MaxHit",
-            "maxPercent": 32,
+            "maxPercent": 96,
             "roll": false,
             "attackCount": 4
           }
@@ -212,7 +211,7 @@
             "targetOverride": "Self"
           },
           {
-            "chance": 1,
+            "chance": 2,
             "effectID": "melvorD:Stun",
             "initialParams": [
               {
@@ -234,13 +233,13 @@
       },
       {
         "id": "BarrageOfFlamingDeath",
-        "defaultChance": 100,
+        "defaultChance": 15,
         "damage": [
           {
             "damageType": "Custom",
             "character": "Attacker",
             "maxRoll": "MaxHit",
-            "maxPercent": 2,
+            "maxPercent": 6,
             "roll": false,
             "attackCount": 0
           },
@@ -248,7 +247,7 @@
             "damageType": "Custom",
             "character": "Attacker",
             "maxRoll": "MaxHit",
-            "maxPercent": 4,
+            "maxPercent": 12,
             "roll": false,
             "attackCount": 1
           },
@@ -256,7 +255,7 @@
             "damageType": "Custom",
             "character": "Attacker",
             "maxRoll": "MaxHit",
-            "maxPercent": 8,
+            "maxPercent": 24,
             "roll": false,
             "attackCount": 2
           },
@@ -264,7 +263,7 @@
             "damageType": "Custom",
             "character": "Attacker",
             "maxRoll": "MaxHit",
-            "maxPercent": 16,
+            "maxPercent": 48,
             "roll": false,
             "attackCount": 3
           }
@@ -272,11 +271,11 @@
         "prehitEffects": [],
         "onhitEffects": [
           {
-            "chance": 1,
+            "chance": 2,
             "effectID": "WTM:Deadfire"
           },
           {
-            "chance": 1,
+            "chance": 2,
             "effectID": "WTM:Deadfire",
             "condition": {
               "character": "Enemy",
@@ -297,7 +296,7 @@
       },
       {
         "id": "SpikedCarapace",
-        "defaultChance": 40,
+        "defaultChance": 15,
         "damage": [],
         "prehitEffects": [
           {
@@ -317,7 +316,7 @@
       },
       {
         "id": "Stonewall",
-        "defaultChance": 30,
+        "defaultChance": 15,
         "damage": [
           {
             "character": "Attacker",
@@ -346,7 +345,7 @@
         "attackInterval": 1000,
         "lifesteal": 0,
         "name": "Stonewall",
-        "description": "Driving your fists into the rocky earth, you conjure a stone barrier, granting you +${preHitEffect0modValue0}% Flat Damage Reduction for ${preHitEffect0turns} turns. <br> Then hurl the stone at the Enemy, dealing damage equal to ${attackDamageMaxValue0}%-${attackDamageMaxValue1}% of your Defence level. Unavoidable.",
+        "description": "Driving your fists into the rocky earth, you conjure a stone shield, granting you +${preHitEffect0modValue0}% Flat Damage Reduction for ${preHitEffect0turns} turns. <br> Then hurl the stone at the Enemy, dealing damage equal to ${attackDamageMinValue0}%-${attackDamageMaxValue0}% of your Defence level. Unavoidable.",
         "descriptionGenerator": "Puts up a wall that <prehitEffect>. Then, deal <damage>. <Avoidable>.",
         "usesRunesPerProc": false,
         "canNormalAttack": true
@@ -411,12 +410,12 @@
         "onhitEffects": [
           {
             "effectID": "melvorD:Burn",
-            "chance": 33.333,
+            "chance": 33,
             "targetOverride": "Target"
           },
           {
             "effectID": "melvorD:Frostburn",
-            "chance": 33.333,
+            "chance": 33,
             "targetOverride": "Target"
           }
         ],
@@ -425,7 +424,7 @@
         "attackInterval": 300,
         "lifesteal": 0,
         "name": "Lich's Madness",
-        "description": "Engulf yourself in umbral flame while your extremities turn to jet ice shards, inflicting Burn and Frostburn on yourself, then strike ${hitCount} times.<br> On the 1st attack, deal ${attackDamageMaxValue0}% of your normal (doubled if Enemy is Burning).<br> On the 2nd and 3rd attacks, deal damage equal tio ${attackDamageMaxValue1} + ${attackDamageMaxValue2}% of your Magic level.<br> Each hit has a ${onHitEffect0chance}% chance to inflict Burn which deals ${onHitEffect0DamageMaxValue0}% of the Enemy's current hitpoints as damage over ${onHitEffect0duration}s, and Frostburn for ${onHitEffect2turns} turns.",
+        "description": "Engulf yourself in umbral flame while your extremities turn to jet ice shards, inflicting Burn and Frostburn on yourself, then strike ${hitCount} times.<br> On the 1st attack, deal ${attackDamageMaxValue0}% of your normal (doubled if Enemy is Burning).<br> On the 2nd and 3rd attacks, deal damage equal tio ${attackDamageMaxValue1} + ${attackDamageMaxValue2}% of your Magic level.<br> Each hit has a ${onHitEffect0chance}% chance to inflict Burn which deals ${onHitEffect0DamageMaxValue0}% of the Enemy's current hitpoints as damage over ${onHitEffect0duration}s, and Frostburn for ${onHitEffect1turns} turns.",
         "descriptionGenerator": "An <avoidable> attack that deals <damage> damage. On a hit, <hitEffect>.",
         "usesRunesPerProc": false
       },
@@ -494,7 +493,7 @@
       },
       {
         "id": "CycloneFist",
-        "defaultChance": 10,
+        "defaultChance": 15,
         "damage": [
           {
             "damageType": "Normal",
@@ -553,7 +552,7 @@
       },
       {
         "id": "ConcussiveSmash",
-        "defaultChance": 30,
+        "defaultChance": 20,
         "damage": [
           {
             "damageType": "Custom",
@@ -592,7 +591,7 @@
       },
       {
         "id": "DevastatingSlice",
-        "defaultChance": 15,
+        "defaultChance": 25,
         "damage": [
           {
             "damageType": "Normal",
@@ -627,7 +626,7 @@
         "damage": [
           {
             "damageType": "Normal",
-            "amplitude": 50
+            "amplitude": 150
           }
         ],
         "prehitEffects": [
@@ -648,7 +647,7 @@
       },
       {
         "id": "WhirlingManoeuvre",
-        "defaultChance": 15,
+        "defaultChance": 25,
         "damage": [
           {
             "damageType": "Normal",
@@ -672,7 +671,7 @@
       },
       {
         "id": "Bloodlust",
-        "defaultChance": 25,
+        "defaultChance": 20,
         "damage": [],
         "prehitEffects": [
           {
@@ -718,7 +717,7 @@
       },
       {
         "id": "DeathApproaches",
-        "defaultChance": 5,
+        "defaultChance": 15,
         "damage": [
           {
             "damageType": "Custom",
@@ -838,8 +837,8 @@
           {
             "name": "stacks",
             "modifiers": {
-              "attackInterval": 1,
-              "damageTaken": 1
+              "attackInterval": 5,
+              "damageTaken": 5
             }
           }
         ],
@@ -1823,7 +1822,6 @@
             }
           }
         ],
-        
         "effectGroups": [
           "melvorD:Debuff",
           "melvorD:Fear"
@@ -7403,9 +7401,6 @@
                   "id": "Thrown1",
                   "level": 1,
                   "shiny": true,
-                  "tooltip": {
-                    "2": "MODIFIER_TOOLTIP_THROWN1"
-                  },
                   "overwriteTypeIcons": [
                     1,
                     1
@@ -7415,17 +7410,6 @@
                     "e"
                   ],
                   "uiMods": {
-                    "conditionalModifiers": [
-                      {
-                        "descriptionLang": "WTM_THROWN1",
-                        "description": "Cannot use Special Attacks",
-                        "condition": {
-                          "type": "WeaponType",
-                          "weaponType": "WTM:LightBows"
-                        },
-                        "modifiers": {}
-                      }
-                    ],
                     "combatEffects": [
                       {
                         "appliesWhen": "HitWithAttack",
@@ -7443,18 +7427,6 @@
                       "appliesWhen": "HitWithAttack",
                       "chance": 25,
                       "effectID": "WTM:Alacrity"
-                    }
-                  ],
-                  "conditionalModifiers": [
-                    {
-                      "condition": {
-                        "type": "WeaponType",
-                        "weaponType": "WTM:Thrown"
-                      },
-                      "isNegative": true,
-                      "modifiers": {
-                        "cantSpecialAttack": 1
-                      }
                     }
                   ]
                 },
@@ -7704,7 +7676,7 @@
                 "Water_Pulse_Staff3"
               ],
               "media": "assets/staves.png",
-              "stupidFlavorText":"Ooh yeah real scary magic dust walking sticks",
+              "stupidFlavorText": "Ooh yeah real scary magic dust walking sticks",
               "mediaAlt": "assets/black_filled_svgs/staves.svg",
               "mediaCol": "assets/filled_svgs/staves.png",
               "type": "magic",
@@ -8369,7 +8341,7 @@
                 "Imbued",
                 "Wand"
               ],
-              "stupidFlavorText":"Cosmo, change the weight of the atom!",
+              "stupidFlavorText": "Cosmo, change the weight of the atom!",
               "kind": "magic",
               "uniq": [
                 "Magic_Wand_Basic1",

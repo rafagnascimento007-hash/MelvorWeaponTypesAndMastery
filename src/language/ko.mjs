@@ -201,7 +201,7 @@ export const language = {
 </div>
 `,
     'MODIFIER_TOOLTIP_AXES4': '<div class="text-center"><span class="text-success font-weight-bold">Hemorrhage</span><br>20초에 걸쳐 준 피해의 최대 500%에 해당하는 피해를 입힙니다.</div>',
-    'MODIFIER_TOOLTIP_HEAVY2': '<div class="text-center"><span class="text-warning font-weight-bold">Killshot (15%)</span><br>적 DR의 100%~200%에 해당하는 피해를 입힙니다. 적중 시 Pinned 1스택을 부여합니다.<br><div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">Pinned</span><br>스택당 공격 속도 간격 +1% 및 받는 피해량 +1% (최대 10스택). 전투 종료 시까지 지속됩니다.</div>',
+    'MODIFIER_TOOLTIP_HEAVY2': '<div class="text-center"><span class="text-warning font-weight-bold">킬샷 (25%)</span><br>일반 피해량의 150%~300% + 적의 DR에 해당하는 피해를 입힙니다. 적중 시, 고정 1중첩을 부여합니다.<br><div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">고정</span><br>중첩당 공격 간격 +5% 및 받는 피해 +5%, 최대 10중첩. 전투가 끝날 때까지 지속됩니다.</div>',
     'MODIFIER_TOOLTIP_HEAVY4': '<div class="text-center"><span class="text-success font-weight-bold">Vulnerability</span><br>스택당 받는 피해량 +1% 증가 (최대 25스택), 고정 저항 -10% 효과를 적용합니다.</div>',
     'MODIFIER_TOOLTIP_HEAVY5': '<div class="text-center"><span class="text-success font-weight-bold">Hunter Stance</span><br>20% 확률로 저항 무시, 치명타 확률 +10%, 치명타 피해량 +50% 효과를 얻습니다.<br> 피격당할 때마다 효과가 약화됩니다.</div>',
 
@@ -370,16 +370,16 @@ export const language = {
 
 
 
-    'MODIFIER_TOOLTIP_GREAT3': '<div class="text-center"><span class="text-warning font-weight-bold">Devastating Slice (15%)</span><br>크고 호선을 그리는 베기로 적에게 검을 내리쳐, 타격당 보통 피해의 최대 75%에 해당하는 피해로 2회 공격합니다.<br> 적중 시 5% 확률로 5턴 동안 동료에게 「동요됨」을 부여합니다.<div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">Shaken</span><br>전체 회피율 및 저항 -5%</div>',
-    'MODIFIER_TOOLTIP_BLUNTS3': '<div class="text-center"><span class="text-warning font-weight-bold">Concussive Smash (30%)</span><br>적의 갑옷을 후려쳐 최대 100 + (적의 DR)%만큼의 보통 피해를 입힙니다. 회피 가능.<br> 적중 시 2턴 동안 눈믐(Daze)을 부여하고 20% 확률로 파괴됨(Broken)을 부여합니다.</div>',
-    'MODIFIER_TOOLTIP_CURVED3': '<div class="text-center"><span class="text-warning font-weight-bold">Mounted Strike (15%)</span><br>일반 공격을 수행하며, 적중 시 동료들에게 각자 필중 공격을 가하도록 지시합니다.</div>',
-    'MODIFIER_TOOLTIP_CROSS3': '<div class="text-center"><span class="text-warning font-weight-bold">Take Aim (15%)</span><br>크로스보우를 지탱할 단단한 지지대를 찾아 3턴 동안 최소 히트에 최대 히트의 +15%만큼을 더합니다.<br> 해당 버프가 이미 활성화되어 있다면 대신 일반 공격을 수행합니다.</div>',
-    'MODIFIER_TOOLTIP_HTH3': '<div class="text-center"><span class="text-warning font-weight-bold">Channeled Palm Strike (10%)</span><br>내면의 힘을 모아 회피 가능한 일반 공격을 가합니다. 보통 피해의 100%를 입히고 적중 시 적을 1턴 동안 기절시킵니다.</div>',
-    'MENU_TOOLTIPS_ARTEFACTS3': '<div class="text-center"><span class="text-warning font-weight-bold">Pandora\'s Spark (15%)</span><br><span>자신과 적에게 3배 증폭된 무작위 효과를 부여합니다</span><div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">Triple-charge</span><br><span>모든 효과 피해량과 모디파일 수치가 3배로 증폭됩니다</span></div>',
-    'MODIFIER_TOOLTIP_THRUSTING3': '<div class="text-center"><span class="text-warning font-weight-bold">Practiced Lunge (15%)</span><br>적의 저항을 무시하는 필중 런지를 수행합니다. 50%의 보통 피해를 입힙니다.</div>',
-    'MODIFIER_TOOLTIP_DAGGER3': '<div class="text-center"><span class="text-warning font-weight-bold">Blindside (15%)</span><br>적의 사각지대를 공략합니다.<br>1 + (은신/50)회 타격하여 보통 피해의 75%를 입힙니다.<br> 각 타격은 치명타 피해량 +30% 보너스를 가집니다.</div>',
-    'MODIFIER_TOOLTIP_HTH5': '<div class="text-center"><span class="text-warning font-weight-bold">Flowing Palm Wave (10%)</span><br>내면의 에너지를 담아 폭풍 같은 일격을 쏟아냅니다. 2회 타격하며, unburdened 상태일 경우 5회 타격합니다.<br> 보통 피해의 50%를 입히고 적중 시 10% 확률로 적을 2턴 동안 기절시킵니다.</div>',
-    'MODIFIER_TOOLTIP_LIGHT3': '<div class="text-center"><span class="text-warning font-weight-bold">Hail of Arrows (25%)</span><br>적 주변을 겨냥해 10발의 화살 비를 퍼부으며, 각 화살은 적중 시 보통 피해의 15%를 입힙니다.</div>',
+    'MODIFIER_TOOLTIP_GREAT3': '<div class="text-center"><span class="text-warning font-weight-bold">파괴적인 베기 (25%)</span><br>넓게 호를 그리며 검을 휘둘러 적에게 2회 타격을 가하며, 타격당 최대 일반 피해량의 75%를 입힙니다.<br> 적중 시, 5%의 확률로 5턴 동안 동요를 부여합니다.<div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">동요</span><br>전체 회피율 및 저항력 -5%</div>',
+    'MODIFIER_TOOLTIP_BLUNTS3': '<div class="text-center"><span class="text-warning font-weight-bold">뇌진탕 강타 (15%)</span><br>적의 갑옷을 강타하여 100 + (적의 DR)%의 일반 피해를 입힙니다. 회피 가능. <br> 2턴 동안 현기증을 부여하며, 적중 시 20%의 확률로 파손을 부여합니다.</div>',
+    'MODIFIER_TOOLTIP_CURVED3': '<div class="text-center"><span class="text-warning font-weight-bold">기마 일격 (15%)</span><br>일반적으로 공격하며, 적중 시 동료들에게 각각 회피 불가능한 공격을 수행하도록 지시합니다</div>',
+    'MODIFIER_TOOLTIP_CROSS3': '<div class="text-center"><span class="text-warning font-weight-bold">조준하기 (15%)</span><br>석궁을 지지할 견고한 받침대를 찾아, 3턴 동안 최대 타격의 +15%를 최소 타격에 추가로 얻습니다.<br> 버프가 이미 활성화된 경우, 대신 일반 공격을 수행합니다.</div>',
+    'MODIFIER_TOOLTIP_HTH3': '<div class="text-center"><span class="text-warning font-weight-bold">기(氣) 집중 장타 (15%)</span><br>내면의 힘을 모아 회피 가능한 일반 공격을 수행합니다. 일반 피해량의 100%를 입히며, 적중 시 적에게 1턴 동안 기절을 부여합니다.</div>',
+    'MENU_TOOLTIPS_ARTEFACTS3': '<div class="text-center"><span class="text-warning font-weight-bold">판도라의 불꽃 (15%)</span><br><span>자신과 적에게 3배로 충전된 무작위 효과를 부여합니다</span><div class="col-12 mb-1 dropdown-divider"></div><span class="text-success font-weight-bold">3배 충전</span><br><span>모든 효과 피해량과 수정치가 3배로 증폭됩니다</span></div>',
+    'MODIFIER_TOOLTIP_THRUSTING3': '<div class="text-center"><span class="text-warning font-weight-bold">숙련된 찌르기 (15%)</span><br>적의 저항력을 무시하는 회피 불가능한 찌르기를 수행합니다. 일반 피해량의 150%를 입힙니다</div>',
+    'MODIFIER_TOOLTIP_DAGGER3': '<div class="text-center"><span class="text-warning font-weight-bold">기습 (15%)</span><br>적의 사각지대를 노립니다.<br>1 + (은신/50)회의 타격을 가하며, 각각 일반 피해량의 75%를 입힙니다. <br> 타격은 치명타 배율 +30%를 얻습니다.</div>',
+    'MODIFIER_TOOLTIP_HTH5': '<div class="text-center"><span class="text-warning font-weight-bold">유수 장파 (15%)</span><br>내면의 기운으로 연속 타격을 퍼붓습니다. 2회, 경장 상태라면 5회 타격합니다. <br> 일반 피해량의 50%를 입히며, 적중 시 10%의 확률로 적에게 2턴 동안 기절을 부여합니다.</div>',
+    'MODIFIER_TOOLTIP_LIGHT3': '<div class="text-center"><span class="text-warning font-weight-bold">화살비 (25%)</span><br>적 주위를 겨냥한 10발의 화살비를 퍼부으며, 각각 적중 시 일반 피해량의 15%를 입힙니다.</div>',
 
 
     'SPECIAL_ATTACK_DESC_ DeathApproaches': "적의 약점을 찔러 적 최대 HP의 ${attackDamageMaxValue0}%에 해당하는 피해를 입힙니다.",
@@ -388,16 +388,17 @@ export const language = {
     'SPECIAL_ATTACK_DESC_ PandorasSpark': "자신과 적에게 3배 증폭된 무작위 효과를 부여합니다.",
     'SPECIAL_ATTACK_DESC_ MountedStrike': "일반 공격을 수행하며, 적중 시 동료들에게 각자 필중 공격을 가하도록 지시합니다.",
     'SPECIAL_ATTACK_DESC_ ConcussiveSmash': "적의 갑옷을 후려쳐 최대 (100 + 적 DR)%만큼의 보통 피해를 입힙니다.<br> 적중 시 2턴 동안 눈믐(Daze)을 부여하고 ${onHitEffect1chance}% 확률로 파괴됨(Broken)을 부여합니다. 회피 가능.",
-    'SPECIAL_ATTACK_DESC_ DevastatingSlice': "크고 호선을 그리는 베기로 적에게 검을 내리쳐, 타격당 보통 피해의 최대 ${attackDamageMaxValue0}%에 해당하는 피해로 ${hitCount}회 공격합니다.<br> 적중 시 ${onHitEffect0chance}% 확률로 동요됨 효과를 부여합니다 (적에게 ${onHitEffect0turns}턴 동안 전체 회피율 -${onHitEffect0modValue}% 및 총 저항 -${onHitEffect0modValue1}%).",
+    'SPECIAL_ATTACK_DESC_ DevastatingSlice': "크고 호선을 그리는 베기로 적에게 검을 내리쳐, 타격당 보통 피해의 최대 ${attackDamageMaxValue0}%에 해당하는 피해로 ${hitCount}회 공격합니다.<br> 적중 시 ${onHitEffect0chance}% 확률로 동요됨 효과를 부여합니다 (적에게 ${onHitEffect0turns}턴 동안 전체 회피율 -${onHitEffect0modValue0}% 및 총 저항 -${onHitEffect0modValue1}%).",
     'SPECIAL_ATTACK_DESC_ ChannelledPalmStrike': "내면의 힘을 모아 회피 가능한 일반 공격을 가합니다. 보통 피해의 ${attackDamageMaxValue0}%를 입히고 적중 시 ${onHitEffect0chance}% 확률로 적을 ${onHitEffect0turns}턴 동안 기절시킵니다.",
     'SPECIAL_ATTACK_DESC_ TakeAim': "크로스보우를 지탱할 단단한 지지대를 찾아 ${preHitEffect0turns}턴 동안 최소 히트에 최대 히트의 +${preHitEffect0modValue0}%만큼을 더합니다.<br> 해당 버프가 이미 활성화되어 있다면 대신 일반 공격을 수행합니다.",
-    'SPECIAL_ATTACK_DESC_ BigSmash': "적을 강타하여 보통 피해의 ${attackDamageMaxValue0}%를 입힙니다. 적중 시 야만적인 힘(Barbaric Strength)을 획득하여 전투 종료 시까지 중첩되는 고정 근접 최대 히트를 ${onHitEffect0modValue}만큼 얻습니다.",
+    'SPECIAL_ATTACK_DESC_ BigSmash': "적을 강타하여 보통 피해의 ${attackDamageMaxValue0}%를 입힙니다. 적중 시 야만적인 힘(Barbaric Strength)을 획득하여 전투 종료 시까지 중첩되는 고정 근접 최대 히트를 ${onHitEffect0modValue0}만큼 얻습니다.",
     'SPECIAL_ATTACK_DESC_ Eradication': "적의 생명력을 거두어 적 현재 HP의 ${attackDamageMaxValue0}%~${attackDamageMaxValue1}%에 해당하는 피해를 입히고, 준 피해의 ${lifesteal}%만큼 치유합니다.<br> 기도 포인트를 소모합니다.",
-    'SPECIAL_ATTACK_DESC_ RelentlessFury': "${hitCount}회 공격을 가하며, 각 타격은 최대 히트의 일정 비율만큼 피해를 입힙니다: 1타—${attackDamageMaxValue0}%, 2타—${attackDamageMaxValue1}%, 3타—${attackDamageMaxValue2}%, 4타—${attackDamageMaxValue3}%, 5타—${attackDamageMaxValue4}%. 각 타격은 적중 시 ${onHitEffect0chance}% 확률로 이번 전투 동안 자신의 피해 저항을 ${onHitEffect0modValue}% 감소시키고 적에게 1턴 기절을 부여합니다.",
+    'SPECIAL_ATTACK_DESC_ RelentlessFury': "${hitCount}회 공격을 가하며, 각 타격은 최대 히트의 일정 비율만큼 피해를 입힙니다: 1타—${attackDamageMaxValue0}%, 2타—${attackDamageMaxValue1}%, 3타—${attackDamageMaxValue2}%, 4타—${attackDamageMaxValue3}%, 5타—${attackDamageMaxValue4}%. 각 타격은 적중 시 ${onHitEffect0chance}% 확률로 이번 전투 동안 자신의 피해 저항을 ${onHitEffect0modValue0}% 감소시키고 적에게 1턴 기절을 부여합니다.",
     'SPECIAL_ATTACK_DESC_ BarrageOfFlamingDeath': "주먹에 영원한 불꽃 라그나르의 영혼을 깃들입니다. ${hitCount}회 공격을 가하며, 각 타격은 최대 히트의 일정 비율만큼 피해를 입힙니다: 1타—${attackDamageMaxValue0}%, 2타—${attackDamageMaxValue1}%, 3타—${attackDamageMaxValue2}%, 4타—${attackDamageMaxValue3}%. 각 타격은 적중 시 ${onHitEffect0chance}% 확률로(적에게 화상이 걸려있다면 확률 2배) 강력한 화상인 데드파이어(Deadfire)를 부여하여 ${onHitEffect0duration}초에 걸쳐 적 현재 체력의 ${onHitEffect0DamageMaxValue0}%를 피해로 입힙니다.",
     'SPECIAL_ATTACK_DESC_ SpikedCarapace': "장갑이 즉시 변형되어 ${preHitEffect0turns}턴 동안 몸을 둘러싸는 가시 껍질이 됩니다. 이 갑각으로 보호받는 동안 반사 피해 +${preHitEffect0modValue0}%, 이동 저하 효과 무시 확률 +${preHitEffect0modValue1}%, 고정 피해 저항 +${preHitEffect0modValue2}%를 얻습니다.<br> 이 버프가 이미 활성화되어 있다면 대신 일반 공격을 수행합니다.",
-    'SPECIAL_ATTACK_DESC_ Stonewall': "단단한 대지에 주먹을 내리꽂아 돌 장벽을 소환하여 ${preHitEffect0turns}턴 동안 고정 피해 저항 +${preHitEffect0modValue0}%를 획득합니다.<br> 그 후 적에게 바위를 던져 자신의 방어 레벨의 ${attackDamageMaxValue0}%~${attackDamageMaxValue1}%에 해당하는 피해를 입힙니다. 필중.",
-    'SPECIAL_ATTACK_DESC_ LichsMadness': "사지를 칠흑 같은 얼음 파편으로 바꾸는 동시에 자신을 그림자 불꽃으로 뒤덮어 자신에게 화상과 동상을 부여한 후 ${hitCount}회 타격합니다.<br> 1타에서는 보통 피해의 ${attackDamageMaxValue0}%를 입힙니다 (적이 화상 상태일 경우 2배).<br> 2타와 3타에서는 마법 레벨의 ${attackDamageMaxValue1} + ${attackDamageMaxValue2}%에 해당하는 피해를 입힙니다.<br> 각 타격은 적중 시 ${onHitEffect0chance}% 확률로 ${onHitEffect0duration}초에 걸쳐 적 현재 체력의 ${onHitEffect0DamageMaxValue0}%를 피해로 주는 화상 및 ${onHitEffect2turns}턴 동안 지속되는 동상을 부여합니다.",
+    'SPECIAL_ATTACK_DESC_ Stonewall': "주먹을 바위 대지에 내리꽂아 돌 방패를 소환하여 ${preHitEffect0turns}턴 동안 고정 피해 감소 +${preHitEffect0modValue0}%를 얻습니다. <br> 그런 다음 돌을 적에게 던져 방어 레벨의 ${attackDamageMinValue0}%-${attackDamageMaxValue0}%에 해당하는 피해를 입힙니다. 회피 불가능.",
+    'SPECIAL_ATTACK_DESC_ LichsMadness': "사지를 칠흑 같은 얼음 파편으로 바꾸는 동시에 자신을 그림자 불꽃으로 뒤덮어 자신에게 화상과 동상을 부여한 후 ${hitCount}회 타격합니다.<br> 1타에서는 보통 피해의 ${attackDamageMaxValue0}%를 입힙니다 (적이 화상 상태일 경우 2배).<br> 2타와 3타에서는 마법 레벨의 ${attackDamageMaxValue1} + ${attackDamageMaxValue2}%에 해당하는 피해를 입힙니다.<br> 각 타격은 적중 시 ${onHitEffect0chance}% 확률로 ${onHitEffect0duration}초에 걸쳐 적 현재 체력의 ${onHitEffect0DamageMaxValue0}%를 피해로 주는 화상 및 ${onHitEffect1turns}턴 동안 지속되는 동상을 부여합니다.",
+    'SPECIAL_ATTACK_DESC_ FistOfTheWinterWinds': "겨울바람을 활용하여 일반 피해량의 ${attackDamageMaxValue0}% + 마법 레벨의 ${attackDamageMaxValue1}%만큼 피해를 입힙니다. 적중 시 ${onHitEffect0chance}%의 확률로 ${onHitEffect0turns}턴 동안 빙결을 부여합니다.",
     'SPECIAL_ATTACK_DESC_ ToxicNeedleFlurry': "너클에서 작은 바늘 ${hitCount}개를 폭풍처럼 발사하여 각각 보통 피해의 최대 ${attackDamageMaxValue0}%까지 입힙니다 (회피 가능).<br> 적중 시 ${onHitEffect0chance}% 확률로 ${onHitEffect0duration}초에 걸쳐 적 최대 체력의 ${onHitEffect0DamageMaxValue0}%를 피해로 주는 독을 부여합니다.",
     'SPECIAL_ATTACK_DESC_ CycloneFist': "${duration}초 동안 바람으로 자신을 감싸며 보통 피해의 ${attackDamageMaxValue0}%를 ${hitCount}회 입힙니다. 공격이 끝날 때까지 전체 회피율 +${preHitEffect0modValue0}% 및 고정 반사 피해 +${preHitEffect0modValue1}을 부여합니다. 회피 가능.",
     'SPECIAL_ATTACK_DESC_ Shatterstrikes': "수정의 힘을 다루어 대상을 향해 민첩하게 두 번 타격하며, 각 타격은 최대 히트의 ${attackDamageMaxValue0}%만큼 피해를 입힙니다 (대상이 수정화된 상태라면 2배).<br> 적중 시 ${onHitEffect0chance}% 확률로 ${onHitEffect0turns}턴 동안 수정화(대상이 기절하고 받는 피해 +50%)를 적용하며, ${onHitEffect1chance}% 확률로 크리스탈 제재(대상의 다음 공격이 피해를 주지 않음)를 적용합니다.",
@@ -406,7 +407,7 @@ export const language = {
     'SPECIAL_ATTACK_DESC_ Blindside': "적의 사각지대를 공략하여 ${hitCount} ( 1 + (은신/50) )회 공격합니다.<br> 타격은 보통 피해의 ${attackDamageMaxValue0}%를 입히고 치명타 피해량 +${preHitEffect0modValue0}% 보너스를 가집니다.",
     'SPECIAL_ATTACK_DESC_ EchoingPalmStrike': "내면의 에너지를 담아 폭풍 같은 일격을 쏟아냅니다. ${hitCount}회 타격합니다 (unburdened 상태일 경우 더 많이 타격).<br> 보통 피해의 ${attackDamageMaxValue0}%를 입히고 적중 시 ${onHitEffect0chance}% 확률로 적을 ${onHitEffect0turns}턴 동안 기절시킵니다.",
     'SPECIAL_ATTACK_DESC_ MultiShot': "적 주변을 겨냥해 ${hitCount}발의 화살 비를 퍼부으며, 각 화살은 적중 시 보통 피해의 ${attackDamageMaxValue0}%를 입힙니다.",
-    'SPECIAL_ATTACK_DESC_ PowerShot': "절대적인 확실함으로 치명적인 화살 한 발을 쏘아 적 DR의 ${attackDamageMinValue0}%~${attackDamageMaxValue0}%에 해당하는 피해를 입힙니다.<br> 자신의 명중 등급이 ${minAccuracy}보다 높으면 이 공격은 절대로 빗나가지 않습니다.<br> 적중 시 Pinned(스택당 공격 속도 간격 +${onHitEffect0modValue0}% 및 받는 피해량 +${onHitEffect0modValue1}%, 최대 10스택)를 1스택 부여합니다. 전투 종료 시까지 지속됩니다.",
+    'SPECIAL_ATTACK_DESC_ PowerShot': "절대적인 확신으로 단 하나의 치명적인 화살을 발사하여 ${attackDamageMinValue0}%-${attackDamageMaxValue0}% + (대상의 DR%)의 일반 타격 피해를 입힙니다 (예: 적의 DR이 25%인 경우 = 175%-325%의 일반 타격 피해). 명중률이 50,000을 초과하면 이 공격은 빗나가지 않습니다. 적중 시, 고정 1중첩을 부여합니다 (+${onHitEffect0modValue0}% 공격 간격 및 +${onHitEffect0modValue1}% 받는 피해 증가, 최대 10중첩). 전투가 끝날 때까지 지속됩니다.",
 
     'MENU_SETTINGS_TOOLTIP': '이 네임스페이스의 무기에 계열을 부여하거나 숙련도 XP를 획득하고 기여하게 만들지 여부입니다.',
 
