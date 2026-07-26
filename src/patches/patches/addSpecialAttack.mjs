@@ -1,6 +1,16 @@
+const exclude = new Set([
+    "Ultima_Godsword",
+    "Royal_Toxins_Spear",
+    "Feather_Storm_Longbow",
+    "Engulfing_Vortex_Longbow",
+    "Crystal_Twin_Blades",
+    "Ghost_Blunderbow",
+    "Hasty_Trident"
+]);
 
 function addEffecttoWeaponList(AttackMap) {
     for (const weapon of AttackMap.weapons) {
+        if(!exclude.has(weapon._localID))
         addAttacktoWeapons(weapon, AttackMap.attack)
     }
 }
