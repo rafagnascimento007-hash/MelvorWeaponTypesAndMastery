@@ -69,7 +69,9 @@ export function miscCombatPatches({ patch }) {
     patch(Player, "attack").after(function (dam, target, attack) {
         if (rollPercentage(this.game.modifiers.getValue("WTM:blessingChance", ModifierQuery.EMPTY))) {
             for (let w = 0; w < 3; w++)
-                this.applyCombatEffect(changeEffectPotency(buffList[Math.floor(Math.random() * buffList.length)], 3), this, { type: "Attack", WTMSpecial: true }, undefined);
+            {const ourEf =buffList[Math.floor(Math.random() * buffList.length)]
+                changeEffectPotency(ourEf , 3); 
+                this.applyCombatEffect(ourEf,  this, { type: "Attack", WTMSpecial: true }, undefined);}
 
         }
     });
