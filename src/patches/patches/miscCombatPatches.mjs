@@ -159,7 +159,7 @@ function changeEffectPotency(effect, potC) {
                     mod.value = mod.value * potC
                 }
             }
-            for (const combt of group?.combatEffects || []) { changeEffectPotency(combt.effect, potC) }
+            for (const combt of group?.combatEffects || []) { if(combt.effect) changeEffectPotency(combt.effect, potC) }
 
 
         })

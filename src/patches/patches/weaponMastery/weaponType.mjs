@@ -30,7 +30,7 @@ class WeaponMasteryLevel extends RealmedObject {
             this.tooltips[ind] = getRielkLangString(key)
         if (data.overwriteTypeIcons) this.overwriteTypeIcons = data.overwriteTypeIcons;
         // I absolutely hate doing it like this
-        this.name = getLangString("MENU_TEXT_LEVEL_HEADER") + levelIndex;
+        this.name = this.type._normName + " " + getLangString("MENU_TEXT_LEVEL_HEADER") + " " + levelIndex;
         if (data.specAttack) {
             this.changeFunc.push("addSpecialAttack");
             this.specAttack = game.specialAttacks.getObjectByID(data.specAttack);
