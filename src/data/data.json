@@ -1722,7 +1722,7 @@
           },
           {
             "type": "String",
-            "value": "+1 stack on Hit and Evade, -1 stack on Miss and Being Hit (min 1 stack, max 10)"
+            "value": "+1 stack on Hit and Evade, -1 stack on Miss (min 1 stack, max 10)"
           }
         ],
         "parameters": [
@@ -1735,9 +1735,9 @@
           {
             "name": "stacks",
             "modifiers": {
-              "convertMissIntoHit": 1,
-              "dodgeChance": 1,
-              "attackInterval": -1
+              "convertMissIntoHit": 1.5,
+              "dodgeChance": 1.5,
+              "attackInterval": -1.5
             }
           }
         ],
@@ -3057,9 +3057,6 @@
               "triggersOn": [
                 {
                   "type": "MissedWithAttack"
-                },
-                {
-                  "type": "HitByAttack"
                 }
               ]
             },
