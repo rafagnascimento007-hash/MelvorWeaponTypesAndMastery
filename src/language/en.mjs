@@ -1,5 +1,8 @@
 export const language = {
 
+        'MENU_TOOLTIP_HOLDING_MASTERED':"Holding Mastered ${wepName}",
+
+
     'WTM_MASTERY_TOOLTIP1':"Weapon Masteries represent your use with a weapon and weapons of that type.",
     'WTM_MASTERY_TOOLTIP2':"Mastery with a weapon is increased primarily by attacking with it, and secondarily by killing enemies.",
     'WTM_MASTERY_TOOLTIP3':"Hover over different elements to learn more about weapon masteries",
@@ -245,7 +248,6 @@ export const language = {
     'WTM_EFFECT_TOOLTIP_SYNCRONIZE': 'At max stacks, below effects activate',
     'WTM_EFFECT_TOOLTIP_STRAIGHTSHOOTER': "Next attack is unavoidable and will Crit",
     'WTM_EFFECT_TOOLTIP_SHROUDED': "You are veiled in shadow",
-
 
 
     'MENU_DANGER_ZONE': 'Danger Zone',

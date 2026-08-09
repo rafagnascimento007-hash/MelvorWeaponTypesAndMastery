@@ -77,7 +77,7 @@ export function patchWeaponTypeLogic({ patch }) {
         if (newType) {
             newType.ToggleActiveWeapon(newWeapon);
             if (newType.isPerWepMod) {
-                newType.toggleMasteredWeaponStats(newWeapon.masteryMaxed);
+                newType.toggleMasteredWeaponStats(newWeapon.masteryMaxed, newWeapon);
             }
         }
     });

@@ -1,6 +1,6 @@
 export const language = {
     
-
+'MENU_TOOLTIP_HOLDING_MASTERED': "Impugna ${wepName} maestrato/a",
     'WTM_MASTERY_TOOLTIP1':"Le maestrie con le armi rappresentano la tua esperienza con un'arma e con le armi di quel tipo.",
     'WTM_MASTERY_TOOLTIP2':"La maestria con un'arma aumenta principalmente attaccando con essa e, in secondo luogo, uccidendo i nemici.",
     'WTM_MASTERY_TOOLTIP3':"Passa il cursore sui diversi elementi per scoprire di più sulle maestrie delle armi.",

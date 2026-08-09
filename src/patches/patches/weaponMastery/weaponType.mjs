@@ -231,10 +231,10 @@ export class WeaponMastery extends RealmedObject {
     }
     addweaponmastery(weapon, init = 0) {
         if (this.IndMods && !this.isPerWepMod) {
-            this.providedStats.addStatObject("Mastered Weapon", this.wepModifiers, this.doubledIndBonuses, 1);
+            this.providedStats.addStatObject(holdingWeaponTooltip(weapon), this.wepModifiers, this.doubledIndBonuses, 1);
         }
         if (!init && this.isPerWepMod) // while not in init, this will only be called with the current weapon, so it's safe
-            this.toggleMasteredWeaponStats(true);
+            this.toggleMasteredWeaponStats(true, weapon);
         weapon.masteryMaxed = 1;
         this.masteredWeapons.set(weapon.id, weapon);
         if (!init)
@@ -268,10 +268,10 @@ export class WeaponMastery extends RealmedObject {
         if (updatePlayer)
             this.game.combat.computeAllStats();
     }
-    toggleMasteredWeaponStats(t) { // This is probably extremely stupid and inefficient, but I don't really care, it works.
+    toggleMasteredWeaponStats(t, weapon) { // This is probably extremely stupid and inefficient, but I don't really care, it works.
         if (t) {
             if (this._providingMastWepStats) return;
-            this.wepProvidedStats.addStatObject("HoldingMasteredWeapon", this.wepModifiers, this.doubledIndBonuses, 1);
+            this.wepProvidedStats.addStatObject(holdingWeaponTooltip(weapon), this.wepModifiers, this.doubledIndBonuses, 1);
             this._providingMastWepStats = 1;
         }
         else {
@@ -287,7 +287,9 @@ export class WeaponMastery extends RealmedObject {
             this.levelUp();
         }
     }
-
+    holdingWeaponTooltip(weapon){ 
+    return {name:templateRielkLangString('MENU_TOOLTIP_HOLDING_MASTERED', { wepName: weapon.name })};
+    }
     // Debug functions
     showWeaponswithXP() {
         for (const weapon of this.allWeapons)

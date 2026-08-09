@@ -26,7 +26,20 @@ Player.prototype.unavoidableSummonAttack = function () {
 
 }
 
-const buffList = game.combatEffects.allObjects.filter(buff => buff.effectGroups.some(group => group == game.combatEffectGroups.getObjectByID("melvorD:Buff")));
+const buffList = game.combatEffects.allObjects.filter(
+    buff => buff.effectGroups.some(group => group === game.combatEffectGroups.getObjectByID("melvorD:Buff"))
+        && checkEffectPurePos(buff)
+);
+console.log(buffList);
+
+const unBbuffList = game.combatEffects.allObjects.filter(buff => buff.effectGroups.some(group => group == game.combatEffectGroups.getObjectByID("melvorD:Buff")));
+const smallerSet = new Set(buffList);
+const difference = unBbuffList.filter(effect => !smallerSet.has(effect));
+console.table(difference.map(effect => ({
+    ID: effect.id,
+    Name: effect.name || effect.userProvidedName,
+    Groups: effect.effectGroups?.map(g => g.id).join(', ')
+})));
 export function miscCombatPatches({ patch }) {
     patch(Player, 'getSlotAttacks').replace(function (_, slot) { // HYPER grimy patch just to get this fucking mod out the door
         if (slot.item.SpecWeaponStats && slot.slot._localID == "Gloves")
@@ -68,10 +81,11 @@ export function miscCombatPatches({ patch }) {
 
     patch(Player, "attack").after(function (dam, target, attack) {
         if (rollPercentage(this.game.modifiers.getValue("WTM:blessingChance", ModifierQuery.EMPTY))) {
-            for (let w = 0; w < 3; w++)
-            {const ourEf =buffList[Math.floor(Math.random() * buffList.length)]
-                changeEffectPotency(ourEf , 3); 
-                this.applyCombatEffect(ourEf,  this, { type: "Attack", WTMSpecial: true }, undefined);}
+            for (let w = 0; w < 3; w++) {
+                const ourEf = buffList[Math.floor(Math.random() * buffList.length)]
+                changeEffectPotency(ourEf, 3);
+                this.applyCombatEffect(ourEf, this, { type: "Attack", WTMSpecial: true }, undefined);
+            }
 
         }
     });
@@ -159,10 +173,27 @@ function changeEffectPotency(effect, potC) {
                     mod.value = mod.value * potC
                 }
             }
-            for (const combt of group?.combatEffects || []) { if(combt.effect) changeEffectPotency(combt.effect, potC) }
+            for (const combt of group?.combatEffects || []) { if (combt.effect) changeEffectPotency(combt.effect, potC) }
 
 
         })
     }
     effect.WTMmutated = true;
+}
+
+
+function checkEffectPurePos(effect) {
+    if(effect.target !== "Self") return true; //doesn't matter then
+    if (effect.statGroups) {
+        for (const group of Object.values(effect.statGroups)) {
+            for (const mod of group?.modifiers || []) {
+                if ((mod.value < 0) !== mod.modifier.inverted) { return false; }
+
+            }
+            for (const combt of group?.combatEffects || []) { if (combt.effect && !checkEffectPurePos(combt.effect)) return false; }
+
+
+        }
+    }
+    return true;
 }

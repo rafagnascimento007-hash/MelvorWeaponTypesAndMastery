@@ -1,4 +1,6 @@
 export const language = {
+    
+    'MENU_TOOLTIP_HOLDING_MASTERED': "Sosteniendo ${wepName} dominado/a",
 
     'WTM_MASTERY_TOOLTIP1':"Las maestrías de armas representan tu experiencia con un arma y con las armas de ese tipo.",
     'WTM_MASTERY_TOOLTIP2':"La maestría con un arma aumenta principalmente al atacar con ella y, en segundo lugar, al matar enemigos.",

@@ -1,5 +1,5 @@
 export const language = {
-    
+    'MENU_TOOLTIP_HOLDING_MASTERED': "Meisterhafte(s) ${wepName} ausgerüstet",
 'WTM_MASTERY_TOOLTIP1':"Waffenmeisterschaften repräsentieren Ihre Erfahrung mit einer Waffe und Waffen dieses Typs.",
     'WTM_MASTERY_TOOLTIP2':"Die Meisterschaft mit einer Waffe erhöht sich in erster Linie durch Angriffe mit ihr und in zweiter Linie durch das Töten von Feinden.",
     'WTM_MASTERY_TOOLTIP3':"Fahren Sie mit der Maus über verschiedene Elemente, um mehr über Waffenmeisterschaften zu erfahren.",

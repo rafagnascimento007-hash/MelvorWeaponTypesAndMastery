@@ -1,4 +1,6 @@
 export const language = {
+
+    'MENU_TOOLTIP_HOLDING_MASTERED': "Tient ${wepName} maîtrisé(e)",
     
     'WTM_MASTERY_TOOLTIP1':"Les maîtrises d'armes représentent votre pratique d'une arme et des armes de ce type.",
     'WTM_MASTERY_TOOLTIP2':"La maîtrise d'une arme augmente principalement en attaquant avec elle, et dans une moindre mesure en éliminant des ennemis.",

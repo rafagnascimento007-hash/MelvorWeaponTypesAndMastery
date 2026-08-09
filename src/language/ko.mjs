@@ -1,5 +1,7 @@
 export const language = {
 
+    'MENU_TOOLTIP_HOLDING_MASTERED': "마스터한 ${wepName} 착용 중",
+
     'WTM_MASTERY_TOOLTIP1':"무기 숙련도는 해당 무기 및 해당 유형의 무기 사용 경험을 나타냅니다.",
     'WTM_MASTERY_TOOLTIP2':"무기 숙련도는 주로 해당 무기로 공격할 때 증가하며, 적을 처치할 때도 추가로 증가합니다.",
     'WTM_MASTERY_TOOLTIP3':"다양한 요소 위에 마우스를 올려 무기 숙련도에 대해 자세히 알아보세요.",

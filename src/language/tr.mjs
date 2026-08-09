@@ -1,5 +1,7 @@
 export const language = {
 
+    'MENU_TOOLTIP_HOLDING_MASTERED': "Usta olunan ${wepName} kuşanıldı",
+
     'WTM_MASTERY_TOOLTIP1':"Silah Ustalıkları, bir silahı ve o türdeki silahları kullanımınızı temsil eder.",
     'WTM_MASTERY_TOOLTIP2':"Bir silahtaki ustalık öncelikle onunla saldırarak, ikincil olarak ise düşmanları öldürerek artar.",
     'WTM_MASTERY_TOOLTIP3':"Silah ustalıkları hakkında daha fazla bilgi edinmek için farklı öğelerin üzerine gelin.",

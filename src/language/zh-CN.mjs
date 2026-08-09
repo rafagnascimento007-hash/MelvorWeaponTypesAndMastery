@@ -1,5 +1,7 @@
 export const language = {
 
+    'MENU_TOOLTIP_HOLDING_MASTERED': "已装备已精通的${wepName}",
+
     'WTM_MASTERY_TOOLTIP1':"武器精通度代表你使用某种武器以及该类型武器的熟练程度。",
     'WTM_MASTERY_TOOLTIP2':"提升武器精通度的主要方式是使用其进行攻击，其次是击杀敌人。",
     'WTM_MASTERY_TOOLTIP3':"将鼠标悬停在不同元素上，可了解有关武器精通度的更多信息。",

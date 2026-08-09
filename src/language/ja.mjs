@@ -1,5 +1,7 @@
 export const language = {
 
+    'MENU_TOOLTIP_HOLDING_MASTERED': "マスター済みの${wepName}を装備中",
+
     'WTM_MASTERY_TOOLTIP1':"武器熟練度は、その武器および同タイプの武器の使用経験を表します。",
     'WTM_MASTERY_TOOLTIP2':"武器熟練度は主にその武器で攻撃することで上昇し、敵を倒すことでも少し上昇します。",
     'WTM_MASTERY_TOOLTIP3':"各要素にホバーすると、武器熟練度の詳細を確認できます。",
