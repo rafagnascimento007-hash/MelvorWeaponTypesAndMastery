@@ -30,8 +30,7 @@ const buffList = game.combatEffects.allObjects.filter(
     buff => buff.effectGroups.some(group => group === game.combatEffectGroups.getObjectByID("melvorD:Buff"))
         && checkEffectPurePos(buff)
 );
-console.log(buffList);
-
+/*
 const unBbuffList = game.combatEffects.allObjects.filter(buff => buff.effectGroups.some(group => group == game.combatEffectGroups.getObjectByID("melvorD:Buff")));
 const smallerSet = new Set(buffList);
 const difference = unBbuffList.filter(effect => !smallerSet.has(effect));
@@ -39,7 +38,7 @@ console.table(difference.map(effect => ({
     ID: effect.id,
     Name: effect.name || effect.userProvidedName,
     Groups: effect.effectGroups?.map(g => g.id).join(', ')
-})));
+})));*/
 export function miscCombatPatches({ patch }) {
     patch(Player, 'getSlotAttacks').replace(function (_, slot) { // HYPER grimy patch just to get this fucking mod out the door
         if (slot.item.SpecWeaponStats && slot.slot._localID == "Gloves")
@@ -183,7 +182,7 @@ function changeEffectPotency(effect, potC) {
 
 
 function checkEffectPurePos(effect) {
-    if(effect.target !== "Self") return true; //doesn't matter then
+    if (effect.target !== "Self") return true; //doesn't matter then
     if (effect.statGroups) {
         for (const group of Object.values(effect.statGroups)) {
             for (const mod of group?.modifiers || []) {
