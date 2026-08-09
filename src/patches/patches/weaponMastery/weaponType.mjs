@@ -231,7 +231,7 @@ export class WeaponMastery extends RealmedObject {
     }
     addweaponmastery(weapon, init = 0) {
         if (this.IndMods && !this.isPerWepMod) {
-            this.providedStats.addStatObject(holdingWeaponTooltip(weapon), this.wepModifiers, this.doubledIndBonuses, 1);
+            this.providedStats.addStatObject(this.holdingWeaponTooltip(weapon), this.wepModifiers, this.doubledIndBonuses, 1);
         }
         if (!init && this.isPerWepMod) // while not in init, this will only be called with the current weapon, so it's safe
             this.toggleMasteredWeaponStats(true, weapon);
@@ -271,7 +271,7 @@ export class WeaponMastery extends RealmedObject {
     toggleMasteredWeaponStats(t, weapon) { // This is probably extremely stupid and inefficient, but I don't really care, it works.
         if (t) {
             if (this._providingMastWepStats) return;
-            this.wepProvidedStats.addStatObject(holdingWeaponTooltip(weapon), this.wepModifiers, this.doubledIndBonuses, 1);
+            this.wepProvidedStats.addStatObject(this.holdingWeaponTooltip(weapon), this.wepModifiers, this.doubledIndBonuses, 1);
             this._providingMastWepStats = 1;
         }
         else {
