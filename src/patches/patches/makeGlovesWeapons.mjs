@@ -153,7 +153,7 @@ const gloves = [
             [{ key: 'attackSpeed', value: 2200 }, { key: 'meleeStrengthBonus', value: 102 }, { key: 'stabAttackBonus', value: 102 }, { key: 'slashAttackBonus', value: 102 }, { key: 'blockAttackBonus', value: 102 }, { key: 'meleeDefenceBonus', value: 104 }, { key: 'rangedDefenceBonus', value: 110 }, { key: 'magicDefenceBonus', value: 51 }, { key: 'resistance', value: 14 },], specialAttacks: ["melvorTotH:AugiteCrystallization"], overrideSpecialChances: [20]
     },
     {
-        item: "melvorTotH:Divinite_Gloves", attackType: "melee", wepStats:
+        item: "melvorTotH:Divine_Gloves", attackType: "melee", wepStats:
             [{ key: 'attackSpeed', value: 2200 }, { key: 'meleeStrengthBonus', value: 112 }, { key: 'stabAttackBonus', value: 112 }, { key: 'slashAttackBonus', value: 112 }, { key: 'blockAttackBonus', value: 112 }, { key: 'meleeDefenceBonus', value: 124 }, { key: 'rangedDefenceBonus', value: 121 }, { key: 'magicDefenceBonus', value: 56 }, { key: 'resistance', value: 15 },], specialAttacks: ["melvorTotH:DivineBreaker"], overrideSpecialChances: [20]
     },
     {
