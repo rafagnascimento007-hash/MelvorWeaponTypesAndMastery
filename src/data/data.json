@@ -536,7 +536,7 @@
           {
             "damageType": "Normal",
             "amplitude": 100,
-            "attackCount": 1
+            "attackCount": 0
           }
         ],
         "prehitEffects": [],
@@ -1689,7 +1689,7 @@
         "parameters": [
           {
             "name": "turns",
-            "initialValue": 1
+            "initialValue": 0
           }
         ],
         "statGroups": [
@@ -4355,7 +4355,7 @@
               "mediaAlt": "assets/black_filled_svgs/curvedswords.svg",
               "mediaCol": "assets/filled_svgs/curvedswords.svg",
               "type": "melee",
-              "isPerWepMod": false,
+              "isPerWepMod": true,
               "wepModifiers": {
                 "modifiers": {
                   "WTM:slashingOnSummon": 15,
